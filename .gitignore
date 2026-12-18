@@ -1,0 +1,11 @@
+# Godot
+.godot/
+# .NET
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+TestResults/
+# Build
+Build/

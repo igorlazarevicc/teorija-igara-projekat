@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Core.Tests/Core.Tests.csproj" />
+  <Project Path="Game/Game.csproj" />
+  <Project Path="Konzola/Konzola.csproj" />
+</Solution>
